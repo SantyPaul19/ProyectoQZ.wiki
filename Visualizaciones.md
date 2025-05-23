@@ -1,4 +1,4 @@
-# 7. Visualizaciones
+## 4.1. Visualizaciones
 
 - [Principales hallazgos]
 - [Limitaciones del estudio]
