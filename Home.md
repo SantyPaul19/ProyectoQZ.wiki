@@ -5,9 +5,9 @@ Bienvenido a la wiki del proyecto **Genera una aplicación de inteligencia artif
 ## Índice
 
 1. [Introducción](Introducción)
-2. [Marco teórico de las tecnologías/librerías usadas](#marco-teórico)
-3. [Descripción del dataset](#dataset)
-4. [Pasos realizados en el proyecto](#proceso)
-   - [Visualizaciones generadas](#visualizaciones)
-5. [Conclusiones](#conclusiones)
-6. [Bibliografía](#bibliografía)
+2. [Marco teórico de las tecnologías/librerías usadas](Marco-Teórico)
+3. [Descripción del dataset](Dataset)
+4. [Pasos realizados en el proyecto](Proceso)
+   - [Visualizaciones generadas](Visualizaciones)
+5. [Conclusiones](Conclusiones)
+6. [Bibliografía](Bibliografía)
