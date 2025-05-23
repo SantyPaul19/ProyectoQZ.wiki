@@ -1,4 +1,4 @@
-# 5. Conclusiones
+# 6. Conclusiones
 
 - [Principales hallazgos]
 - [Limitaciones del estudio]
