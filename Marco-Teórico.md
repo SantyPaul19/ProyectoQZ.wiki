@@ -2,6 +2,12 @@
 
 ***
 
+- **Jupyter Notebooks**: Es una herramienta interactiva que combina código, texto, ecuaciones y visualizaciones en un solo documento. Cada notebook se compone de celdas que contiene código ejecutable (código Python). Jupyter se puede usar localmente o en la nube, como Google Colab, su versatilidad y facilidad al usarlo han convertido en la herramienta esencial en investigación, educación y desarrollo tecnológico
+
+- **Git y GitHub**: Git es un sistema de control de versiones distribuido, el cual permite registro de cambios en el código fuente y colaborar con otros desarrolladores. GitHub, en cambio, es una plataforma que está basado en la web en la cual es alojado repositorios Git y proporciona herramientas para la colaboración, revisión de código, gestión de proyectos y mucho más. 
+Git y GitHub permite el desarrollo de software en una forma eficiente, segura y en equipo, promoviendo las buenas prácticas como el control de versiones, la documentación e integración continua.
+
+
 - **Python**: Lenguaje de programación de alto nivel, que ha llegado en la actualidad a ser uno de los principales lenguajes para análisis y modelado.
 Poseer una sintaxis clara y concisa hace que el aprendizaje y colaboración entre equipos multidisciplinarios sea fácil. En este proyecto se utiliza como el entorno principal, que nos ayuda a ejecutar los procesos de análisis. 
 
