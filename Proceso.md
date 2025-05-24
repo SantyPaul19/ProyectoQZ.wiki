@@ -13,12 +13,23 @@ Para graficar en todas las librerías necesitaremos cargar el dataset o leerlo e
 
 * Bokeh: Importaremos la librería si no la tenemos, también pondremos a correr el visualizador para Jupyter Notebook (output_notebook()), en esta grafica vamos a poner el umbral de cada detalle (columna) que posee el dataset. 
 
-* Bokeh: Importaremos la librería si no la tenemos, iniciaremos la interfaz y la gráfica en esta librería decidiremos como hacerla, ya que cogemos arrastramos lo que vamos a querer graficar
+* Pygwalker: Importaremos la librería si no la tenemos, iniciaremos la interfaz y la gráfica en esta librería decidiremos como hacerla, ya que cogemos arrastramos lo que vamos a querer graficar
  
 
 ## 4.1 Visualizaciones generadas
 
 Se generaron los siguientes gráficos:
-- Gráfico de distribución de [variable]
-- Heatmap de correlación
-- Diagrama de dispersión entre [var1] y [var2]
+* Matplotlib
+
+![Matplotlib](https://github.com/user-attachments/assets/8e09fd85-dd8a-4e83-bfee-6ee9774c5955)
+
+
+* Bokeh
+
+![Bokeh](https://github.com/user-attachments/assets/ff6470ab-4cf9-4ea5-8d54-b4adb87f0011)
+
+
+* Pygwalker
+
+![Pygwalker](https://github.com/user-attachments/assets/c7747b29-1b2e-4d52-97b8-d350d3540357)
+
