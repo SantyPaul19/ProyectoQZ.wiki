@@ -1,6 +1,6 @@
 # 📊 3. Descripción del dataset usado
 
-Los dataset utilizados en este proyecto poseen infromacion relevante para el analisis y modelado. Se tuvo dos cataset en diferentes formatos los cuales son en .CSV y .bd. Con estos se estructuro una combinada para facilitar la visualizacion de patrones en los datos. 
+Los dataset utilizados en este proyecto poseen información relevante para el análisis y modelado. Se tuvo dos dataset en diferentes formatos los cuales son en .CSV y .BD. Con estos se estructuro una combinada para facilitar la visualizacion de patrones en los datos. 
 
 ***
 
